@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-17",
+ "snapshotDays": 16,
+ "tracked": 324,
+ "velocity": [
+  {
+   "name": "acme/orca",
+   "url": "https://github.com/acme/orca",
+   "stars": 50000,
+   "forks": 3000,
+   "language": "TypeScript",
+   "created": "2026-03-17",
+   "pushed": "2026-12-17",
+   "description": "fleet",
+   "topics": [
+    "ai"
+   ],
+   "gain": 7000,
+   "spanDays": 7,
+   "perDay": 1000,
+   "note": "深耕样本",
+   "score": 23,
+   "tier": "深耕",
+   "license": "MIT",
+   "trend": [
+    {
+     "date": "2026-12-02",
+     "stars": 43000,
+     "forks": 100
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 43460,
+     "forks": 101
+    },
+    {
+     "date": "2026-12-04",
+     "stars": 43920,
+     "forks": 102
+    },
+    {
+     "date": "2026-12-05",
+     "stars": 44380,
+     "forks": 103
+    },
+    {
+     "date": "2026-12-06",
+     "stars": 44840,
+     "forks": 104
+    },
+    {
+     "date": "2026-12-07",
+     "stars": 45300,
+     "forks": 105
+    },
+    {
+     "date": "2026-12-08",
+     "stars": 45760,
+     "forks": 106
+    },
+    {
+     "date": "2026-12-09",
+     "stars": 46220,
+     "forks": 107
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 46680,
+     "forks": 108
+    },
+    {
+     "date": "2026-12-11",
+     "stars": 47140,
+     "forks": 109
+    },
+    {
+     "date": "2026-12-12",
+     "stars": 47600,
+     "forks": 110
+    },
+    {
+     "date": "2026-12-13",
+     "stars": 48060,
+     "forks": 111
+    },
+    {
+     "date": "2026-12-14",
+     "stars": 48520,
+     "forks": 112
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 48980,
+     "forks": 113
+    },
+    {
+     "date": "2026-12-16",
+     "stars": 49440,
+     "forks": 114
+    },
+    {
+     "date": "2026-12-17",
+     "stars": 49900,
+     "forks": 115
+    }
+   ]
+  },
+  {
+   "name": "acme/skills",
+   "url": "https://github.com/acme/skills",
+   "stars": 30000,
+   "forks": 2400,
+   "language": "Markdown",
+   "created": "2026-10-01",
+   "pushed": "2026-12-16",
+   "description": "skills",
+   "topics": [],
+   "gain": 3500,
+   "spanDays": 7,
+   "perDay": 500,
+   "note": "",
+   "score": 25,
+   "tier": "深耕",
+   "license": "MIT",
+   "trend": [
+    {
+     "date": "2026-12-02",
+     "stars": 26500,
+     "forks": 100
+    },
+    {
+     "date": "2026-12-03",
+     "stars": 26730,
+     "forks": 101
+    },
+    {
+     "date": "2026-12-04",
+     "stars": 26960,
+     "forks": 102
+    },
+    {
+     "date": "2026-12-05",
+     "stars": 27190,
+     "forks": 103
+    },
+    {
+     "date": "2026-12-06",
+     "stars": 27420,
+     "forks": 104
+    },
+    {
+     "date": "2026-12-07",
+     "stars": 27650,
+     "forks": 105
+    },
+    {
+     "date": "2026-12-08",
+     "stars": 27880,
+     "forks": 106
+    },
+    {
+     "date": "2026-12-09",
+     "stars": 28110,
+     "forks": 107
+    },
+    {
+     "date": "2026-12-10",
+     "stars": 28340,
+     "forks": 108
+    },
+    {
+     "date": "2026-12-11",
+     "stars": 28570,
+     "forks": 109
+    },
+    {
+     "date": "2026-12-12",
+     "stars": 28800,
+     "forks": 110
+    },
+    {
+     "date": "2026-12-13",
+     "stars": 29030,
+     "forks": 111
+    },
+    {
+     "date": "2026-12-14",
+     "stars": 29260,
+     "forks": 112
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 29490,
+     "forks": 113
+    },
+    {
+     "date": "2026-12-16",
+     "stars": 29720,
+     "forks": 114
+    },
+    {
+     "date": "2026-12-17",
+     "stars": 29950,
+     "forks": 115
+    }
+   ]
+  }
+ ],
+ "newSurge": [
+  {
+   "name": "new/fake",
+   "url": "https://github.com/new/fake",
+   "stars": 3000,
+   "forks": 9,
+   "language": "Python",
+   "created": "2026-12-15",
+   "pushed": "2026-12-16",
+   "description": "x",
+   "topics": [],
+   "ageDays": 2,
+   "perDay": 1500,
+   "suspicious": true,
+   "note": "",
+   "score": null,
+   "tier": "",
+   "license": "",
+   "trend": [
+    {
+     "date": "2026-12-15",
+     "stars": 0,
+     "forks": 100
+    },
+    {
+     "date": "2026-12-16",
+     "stars": 1500,
+     "forks": 101
+    },
+    {
+     "date": "2026-12-17",
+     "stars": 3000,
+     "forks": 102
+    }
+   ]
+  },
+  {
+   "name": "new/real",
+   "url": "https://github.com/new/real",
+   "stars": 4000,
+   "forks": 800,
+   "language": "Go",
+   "created": "2026-12-10",
+   "pushed": "2026-12-17",
+   "description": "y",
+   "topics": [],
+   "ageDays": 7,
+   "perDay": 571.4,
+   "suspicious": false,
+   "note": "",
+   "score": 11,
+   "tier": "流量型",
+   "license": "GPL-3.0",
+   "trend": [
+    {
+     "date": "2026-12-10",
+     "stars": 0,
+     "forks": 100
+    },
+    {
+     "date": "2026-12-11",
+     "stars": 571,
+     "forks": 101
+    },
+    {
+     "date": "2026-12-12",
+     "stars": 1142,
+     "forks": 102
+    },
+    {
+     "date": "2026-12-13",
+     "stars": 1713,
+     "forks": 103
+    },
+    {
+     "date": "2026-12-14",
+     "stars": 2284,
+     "forks": 104
+    },
+    {
+     "date": "2026-12-15",
+     "stars": 2855,
+     "forks": 105
+    },
+    {
+     "date": "2026-12-16",
+     "stars": 3426,
+     "forks": 106
+    },
+    {
+     "date": "2026-12-17",
+     "stars": 3997,
+     "forks": 107
+    }
+   ]
+  }
+ ]
+}
