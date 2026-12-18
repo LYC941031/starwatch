@@ -44,6 +44,12 @@ Env overrides (URL or local file path): `STARWATCH_FEED_URL`, `STARWATCH_HISTORY
 - Suspicious flag = age ≤3 days **and** >800 stars/day **and** fork rate <2% (experience threshold, uncalibrated). Flagged projects stay listed; the flag is a prompt to inspect, not an accusation.
 - Scores/notes are editorial, from the AI Unlock Hub monetization scoring table.
 
+## WeChat Mini Program
+
+The same data on your phone — scan with WeChat to open 星标风向标 (Star Vane), updated daily:
+
+<img src="assets/miniprogram-qrcode.jpg" width="220" alt="星标风向标 mini program QR code">
+
 ## License
 
 MIT
