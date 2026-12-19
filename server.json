@@ -1,1 +1,42 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json","description":"GitHub star velocity from daily snapshots: surge boards, per-project trend, suspicious-star flags with stated basis, and 30-day follow-up. Read-only, no API key.","name":"io.github.LYC941031/starwatch","packages":[{"environmentVariables":[{"description":"Override feed URL or local file path (default https://aiunlockhub.com/data/miniprogram-feed.json)","isRequired":false,"isSecret":false,"name":"STARWATCH_FEED_URL"},{"description":"Override history export URL or local file path (default https://aiunlockhub.com/data/snapshots-export.json)","isRequired":false,"isSecret":false,"name":"STARWATCH_HISTORY_URL"}],"identifier":"starwatch","registryType":"npm","runtimeArguments":[{"name":"mcp","type":"positional"}],"transport":{"type":"stdio"},"version":"0.1.0"}],"repository":{"source":"github","url":"https://github.com/LYC941031/starwatch"},"title":"starwatch","version":"0.1.0","websiteUrl":"https://aiunlockhub.com/github-stars/"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "description": "GitHub star velocity boards, project trends and suspicious-star flags from daily snapshots.",
+  "name": "io.github.LYC941031/starwatch",
+  "packages": [
+    {
+      "environmentVariables": [
+        {
+          "description": "Override feed URL or local file path (default https://aiunlockhub.com/data/miniprogram-feed.json)",
+          "isRequired": false,
+          "isSecret": false,
+          "name": "STARWATCH_FEED_URL"
+        },
+        {
+          "description": "Override history export URL or local file path (default https://aiunlockhub.com/data/snapshots-export.json)",
+          "isRequired": false,
+          "isSecret": false,
+          "name": "STARWATCH_HISTORY_URL"
+        }
+      ],
+      "identifier": "starwatch",
+      "registryType": "npm",
+      "runtimeArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.1.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/LYC941031/starwatch"
+  },
+  "title": "starwatch",
+  "version": "0.1.0",
+  "websiteUrl": "https://aiunlockhub.com/github-stars/"
+}
